@@ -64,7 +64,11 @@ Open `SKILL.md`, skip the YAML header (`--- ... ---`) and paste the rest as cust
 
 ## ✍️ Authorship
 
-All skills in this repository were conceived, designed and curated by me. Their content is grounded in my own university coursework, lecture notes and domain criteria; AI assistance was used to help draft and structure the instructions, as noted in each skill's README.
+All skills in this repository were conceived, designed and curated by me and a mix of Generative AI models. AI assistance was used to help draft and structure the instructions, as noted in each skill's README. Each skill is built on the following source material:
+
+- **informe (LaTeX reports):** my own personalised LaTeX template, based on the original template by Ernest Tarrús.
+- **bioestadistica:** course documentation from the Biostatistics subject of the Medicine degree at the Universitat Internacional de Catalunya (UIC).
+- **pliegos-arquitectura-es:** domain content written entirely by hand by my father, included with his consent.
 
 ---
 
