@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-A collection of custom **Agent Skills** for Claude that I have designed and written myself. Each skill packages a set of instructions, reference material and templates (a `SKILL.md` file plus its assets) so that Claude follows a strict, repeatable workflow for a specific academic or professional task.
+A collection of custom **Agent Skills** for Claude that I have designed and written with AI assistance. Each skill packages a set of instructions, reference material and templates (a `SKILL.md` file plus its assets) so that Claude follows a strict, repeatable workflow for a specific academic or professional task.
 
 ---
 
