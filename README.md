@@ -62,7 +62,7 @@ Open `SKILL.md`, skip the YAML header (`--- ... ---`) and paste the rest as cust
 
 ---
 
-## ✍️ Authorship
+## Authorship
 
 All skills in this repository were conceived, designed and curated by me and a mix of Generative AI models. AI assistance was used to help draft and structure the instructions, as noted in each skill's README. Each skill is built on the following source material:
 
